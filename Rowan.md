@@ -13,3 +13,6 @@
 
 ## Seraph
 Your light is a pure thing that burns away the Umbra. My people's lore teaches me that even decay holds the promise of new life. Do you believe your power can truly heal the blighted land, or can it only burn away what is broken?
+
+## Wizard
+My lore is the living memory of my ancestors, but you dig up the dead bones of history and try to give them new life. In your pursuit of ancient power, what is the true cost you are willing to pay?

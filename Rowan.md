@@ -1,1 +1,15 @@
->  ...
+# Connections
+## Bard
+"Your art brings life to the desolate. My people's song has been silenced by the Umbra's despair. Do you truly believe a song can reignite a spirit it has consumed, or is it merely a beautiful lie to feel alive?"
+
+## Ranger
+"You know the wilderness intimately, but do you see it as a place to be conquered, or as a living thing to be healed? Tell me about the most beautiful part of a blighted forest you have ever seen."
+
+## Rogue
+"My people use the shadows to hide from the Umbra's sight. You seem to use them to take things. Have you ever taken something that felt like a piece of the world's soul, and what did you do with it?"
+
+## Warrior
+"You fight the Umbra with a blade, but how can steel mend a broken world? When the fighting is over, will you help me plant the seeds of renewal, or will you just leave the dead soil behind?"
+
+## Seraph
+Your light is a pure thing that burns away the Umbra. My people's lore teaches me that even decay holds the promise of new life. Do you believe your power can truly heal the blighted land, or can it only burn away what is broken?

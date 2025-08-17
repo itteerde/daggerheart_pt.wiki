@@ -16,7 +16,14 @@ Your light is a pure thing that burns away the Umbra. My people's lore teaches m
 
 
 ## Wizard
-
 > My lore is the living memory of my ancestors, but you dig up the dead bones of history and try to give them new life. In your pursuit of ancient power, what is the true cost you are willing to pay?
 
 > Power? The pursuit of power is what brought this upon people. Well, and the sensitvity of who are supposed to be higher beings, but jumped to thorwing a tantrum abandoning their ... sheep. There is nothing I won't sacrifice to have anyone escape this hell. Ask the old ones about the times before the heresy. This must end.
+
+# Connection Responses to others
+
+## For Talokai - The Warrior
+### Question:
+You could tell when I was truly afraid of something in nature. What was it?
+
+### Response:

@@ -27,3 +27,4 @@ Your light is a pure thing that burns away the Umbra. My people's lore teaches m
 You could tell when I was truly afraid of something in nature. What was it?
 
 ### Response:
+

@@ -28,3 +28,6 @@ You could tell when I was truly afraid of something in nature. What was it?
 
 ### Response:
 
+## For Robin 
+### Question:
+I imagine your connection to the Land is similar to how I feel towards the see. How do your beliefs inspire your actions?

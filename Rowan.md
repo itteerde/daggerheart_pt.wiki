@@ -31,3 +31,5 @@ You could tell when I was truly afraid of something in nature. What was it?
 ## For Robin 
 ### Question:
 I imagine your connection to the Land is similar to how I feel towards the see. How do your beliefs inspire your actions?
+### Response:
+The Ancient Willow Tree at the center of my village teaches us to listen to nature, and we will be guided and protected. By tending to nature and those around me, nature will guide us to our destination.

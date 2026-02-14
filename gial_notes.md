@@ -12,4 +12,4 @@ To our horror however, when we were waiting for this audience, we noticed *name*
 
 Our thoughts, when looking into it ourselves first, had been to make sure anything was wrong in the first place, and then either being happy we were imagining things, or present you with the findings, and appeal to you to take the necessary measures to protect your community and the whole lands. But it turned out to be right at the point of no return, the ritual summoning whatever is encroaching on us from below already being fully prepared, the cultists hastening it as we arrived at the place. We did however manage to interrupt them, **stop them**.
 
-We beg for forgiveness for overstepping, and to take into account that the outcome has been getting rid of a major threat to your community.
+We beg for forgiveness, should we have overstepped, yet to take into account that the outcome has been getting rid of a major threat to your community, and the intent **to help**.
